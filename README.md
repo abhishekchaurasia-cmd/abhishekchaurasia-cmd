@@ -2,7 +2,7 @@
 
 **Software Development Engineer (SDE) Intern**  
 🏢 Copan Consultancy Services Pvt. Ltd.  
-🎓 Chitkara University, Punjab | Class of 2026  
+🎓 Chitkara University, Punjab   
 
 ---
 
@@ -96,16 +96,9 @@ I believe in writing clean, maintainable code and continuously improving through
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/abhishekchaurasia-cmd  
-- Portfolio: *Coming Soon*  
-- Email: *Add your professional email*
+- Email: abhishekchaurasia@copancs.com
 
 ---
 
-## 🏷️ Keywords
-
-`SDE Intern` `Backend Developer` `Web Security` `AI & ML`  
-`Node.js` `React` `System Design` `Copan Consultancy Services`
-
----
 
 ⭐ *Feel free to explore my repositories and connect for collaboration or opportunities.*
